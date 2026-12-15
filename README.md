@@ -2,6 +2,26 @@
 
 A 3D-printed, Commodore 64-style wedge case for the Tynemouth **Mini PET v1.48** board and the TexElec **Petskey v1.1** keyboard. It prints in four pieces without supports and screws together with M3 hardware.
 
+![The finished case from the front](docs/images/photo_front.jpg)
+
+![The finished case from the rear right](docs/images/photo_rear.jpg)
+
+## The built case
+
+The photos show the case as built from `stl/printed/`:
+
+- **Top:** two halves in transparent PETG, printed deck-down on a textured plate. The deck comes out frosted rather than clear; the keyboard PCB and the READY LED show through, finer detail does not.
+- **Base:** black, floor-down. The right half is PLA and the left half is PETG, and the two blacks match closely enough that the join does not show.
+- **Badge:** the "MINI PET" lettering is a separate 1 mm insert in black PLA, pressed into the lettered slot at the back left of the deck. Its letter shapes are fitted to the legends on the Petskey keycaps.
+- **Deck styling:** five grooves run across the back of the deck, C64C-style. The two small holes above the keys are for pressing RESET and NMI with a pen, and the larger one is the READY LED window.
+- **Seam:** the top is split down the middle to fit the printer bed, so a seam line runs front to back through the deck. Two screws through a flange inside the case hold the halves together.
+- **Rear:** three open notches expose the Mini PET's IEEE-488, user-port and datasette edge connectors.
+- **Right side:** one notch for the power and video jacks.
+
+Total filament for the four case parts was about 540 g, and each top half took about 15 hours at the slow, clarity-oriented settings below.
+
+Rendered views:
+
 ![Assembled case, rendered](docs/images/preview_assembled.png)
 
 | | |
