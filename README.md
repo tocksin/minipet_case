@@ -2,6 +2,9 @@
 
 A 3D-printed, Commodore 64-style wedge case for the Tynemouth **Mini PET v1.48** board and the TexElec **Petskey v1.1** keyboard. It prints in four pieces without supports and screws together with M3 hardware.
 
+- **Mini PET** (Tynemouth Software, sold as a kit by The Future Was 8-bit): [overview of the original Mini PET](https://www.hackster.io/news/tynemouth-software-s-mini-pet-brings-back-a-commodore-classic-on-its-own-or-in-an-original-chassis-7aa113b90a70) and the [TFW8b product news archive](https://www.tfw8b.com/?p=3148). This is the original Mini PET, not the later Mini PET 40/80.
+- **Petskey keyboard PCB** (TexElec): [product page](https://texelec.com/product/petskey/) and [documentation (PDF)](https://texelec.com/wp-content/uploads/2020/08/Petskey-Keyboard-PCB-Documentation.pdf).
+
 ![The finished case from the front](docs/images/photo_front.jpg)
 
 ![The finished case from the rear right](docs/images/photo_rear.jpg)
