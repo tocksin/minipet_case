@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+src/*/stl/*
+!src/*/stl/.gitkeep
+src/*/prev/*
+!src/*/prev/.gitkeep
+src/*/checks/*.json
+src/*/checks/*.txt
+*.gcode
+*.gcode.3mf
