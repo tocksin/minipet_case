@@ -142,6 +142,14 @@ All dimensions live in `params.py`. `make_test.py` builds the Mini PET fit-test 
 - Mini PET components are assumed under 10 mm tall, except the keyboard header with its ribbon plug (20 mm).
 - Ribbon plug sizes, edge-connector plug widths and jack heights came from photos.
 
+## Future ideas
+
+Things I would add if I got more ambitious. None of these is designed or in the STLs yet.
+
+- **Power switch on the case.** The case has no power switch. Adding one means modifying the Mini PET by soldering extra wires to the board, and a panel-mount switch in the case.
+- **Reset button on the case.** Reset is currently reached with a pen through a hole in the deck. A panel-mount button wired to the board would bring it out properly. Together with the power switch, that is two panel-mount parts and two new openings in the case.
+- **READY LED at the top of the case.** The LED currently stays on the board and shows through the deck. Bringing it up to the case surface would need a new LED and probably a 3D-printed spacer to hold it.
+
 ## Credits
 
 Designed by tocksin with Claude (Anthropic). The Mini PET is by Tynemouth Software and the Petskey keyboard by TexElec; this case is an independent project and is not affiliated with either.
